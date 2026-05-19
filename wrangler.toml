@@ -1,0 +1,13 @@
+name = "halo-dispatch-api"
+main = "worker/halo-proxy.js"
+compatibility_date = "2026-05-18"
+
+# Set these as encrypted Cloudflare Worker secrets:
+# wrangler secret put HALO_CLIENT_ID
+# wrangler secret put HALO_CLIENT_SECRET
+
+[vars]
+# Copy these values from HaloPSA > Configuration > Integrations > HaloPSA API > API Details.
+HALO_AUTH_URL = "https://gagepsa.halopsa.com/auth"
+HALO_RESOURCE_SERVER = "https://gagepsa.halopsa.com/api"
+HALO_SCOPE = "all"
